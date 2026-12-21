@@ -73,14 +73,23 @@
   <icon type="remote">https://freelensapp.github.io/images/freelens-logo-512.png</icon>
   <content_rating type="oars-1.1"/>
   <releases>
-    <release version="2.1.0" date="2026-11-21">
+    <release version="2.2.0" date="2026-12-21">
       <description translatable="no">
-        <p>The first feature release after v2.0.0, with the security fixes of Node v24.22.3.</p>
+        <p>The release of the extension marketplace: the extensions of Freelens can be found and installed from inside Freelens. Each cluster can also have colors of its own, which the whole window takes while the cluster is shown, so that the contexts stay visually apart and a production cluster never looks like a test one. Freelens keeps up with large clusters, and its details show what Kubernetes added up to 1.38.</p>
         <p>It is a release full of fixes and new features made by the wonderful Freelens community, and special thanks go to everyone who contributed to it.</p>
-        <p>v2.1.0 brings themes as files with eight built-in themes, a choice of accent color and zoom level, overviews as cards, combined logs for the pods of a workload, debugging a pod in an ephemeral container, copying the values of the details in one click, the certificate details of secrets, the mutating admission policies, metrics for GKE clusters from Google Managed Prometheus, and Helm releases read straight from the Kubernetes API. The extension API gains a credential store encrypted with the secret store of the system, the certificate view of secrets, the overview cards, the copy controls and the generic components the views of Freelens are built from. It also fixes the connection to clusters whose kubeconfig has a colon in its file name or is written in UTF-16, Windows shells given by name, custom extension registries served under a path, the metrics of several setups, and several issues of the logs, the sidebar and the details.</p>
+        <p>v2.2.0 brings:</p>
+        <ul>
+          <li>A marketplace of extensions on the Extensions page, where an extension is found, installed, updated and uninstalled in one click.</li>
+          <li>An accent color for each cluster, so that the window shows which cluster is open.</li>
+          <li>A Freelens that keeps up with large clusters: lists come in pages, stores keep every object, lists filter and update with less work and stay where they are scrolled, the cluster overview loads its metrics, and a response too big or cut off fails with an error instead of freezing the window.</li>
+          <li>Kubernetes 1.38: the details of Pods, containers, workloads and storage show what Kubernetes added up to 1.38, and VolumeAttachments and CertificateSigningRequests have pages of their own.</li>
+          <li>More for each cluster and node: a kubectl and a helm of its own for each cluster, a strip of what the cluster is on its overview, the images of a node in its details, cordoning and draining a node without a shell, and a back icon in the details drawer.</li>
+          <li>A wider extension API: the card the host draws its panels on, the ring chart of the workloads overview, the printer columns of a custom resource rendered or hidden by an extension, the status code of a failed request and the load errors of a store.</li>
+        </ul>
+        <p>It also finds the pages of a cluster in the command palette by the short names that kubectl knows, keeps back and forward within the cluster shown, shows when the events of the events.k8s.io/v1 API happened, and moves the resource templates of your own to the user data directory of Freelens.</p>
         <p>The full release notes are available on the GitHub Releases page.</p>
       </description>
-      <url type="details">https://github.com/freelensapp/freelens/releases/tag/v2.1.0</url>
+      <url type="details">https://github.com/freelensapp/freelens/releases/tag/v2.2.0</url>
     </release>
   </releases>
 </component>
